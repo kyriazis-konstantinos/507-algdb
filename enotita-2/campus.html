@@ -213,6 +213,45 @@
       </div>
     </div>
 
+    <section class="coffee-section" id="canteen-section" aria-labelledby="canteen-heading">
+      <h2 id="canteen-heading">Πού ανοίγω κυλικείο;</h2>
+      <div class="coffee-controls">
+        <div class="coffee-buttons">
+          <button id="btn-canteen" type="button">Πού ανοίγω κυλικείο;</button>
+          <button id="btn-canteen-second" type="button">Κράτα το Μ, βρες δεύτερο</button>
+        </div>
+        <div id="canteen-info" class="coffee-info" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <div class="tours-section" id="canteen-results" style="display:none;">
+      <div class="table-heading">
+        <h2>Θέσεις για το κυλικείο</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Θέση</th><th>Μέσος όρος (m)</th><th>Χειρότερη (m)</th><th>Από κόμβο</th></tr>
+          </thead>
+          <tbody id="canteen-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="tours-section" id="canteen-second-results" style="display:none;">
+      <div class="table-heading">
+        <h2>Δεύτερο κυλικείο (το Μ μένει)</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Υποψήφιο δεύτερο</th><th>Μέσος όρος (m)</th><th>Χειρότερη (m)</th><th>Από κόμβο</th></tr>
+          </thead>
+          <tbody id="canteen-second-rows"></tbody>
+        </table>
+      </div>
+    </div>
+
     <div class="data-tables">
       <section aria-labelledby="nodes-heading">
         <div class="table-heading">
@@ -242,7 +281,7 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/ol@10.6.1/dist/ol.js"></script>
-  <script src="campus.js?v=4"></script>
-  <script src="campus-page.js?v=4"></script>
+  <script src="campus.js?v=5"></script>
+  <script src="campus-page.js?v=5"></script>
 </body>
 </html>
