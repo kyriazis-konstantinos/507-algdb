@@ -68,6 +68,9 @@
     .swatch.building { width: 14px; height: 11px; border: 1px solid #8e9d76; background: #dce5c5; }
     .swatch.origin { width: 12px; height: 12px; border-radius: 50%; background: #e66d45; }
     .swatch.stop { width: 12px; height: 12px; border-radius: 50%; background: #1b6658; }
+    .swatch.best-avg { width: 12px; height: 12px; border-radius: 50%; background: #1b6658; }
+    .swatch.best-worst { width: 12px; height: 12px; border-radius: 50%; background: #7b2d8e; }
+    .swatch.current-m { width: 12px; height: 12px; border-radius: 50%; background: #e66d45; }
     .map-caption small { color: var(--muted); font-size: 11px; }
     .data-tables { display: grid; grid-template-columns: .85fr 1.15fr; gap: 36px; margin-top: 36px; }
     .table-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
@@ -169,6 +172,9 @@
           <span class="legend-item"><i class="swatch all-routes"></i>Όλες οι σειρές</span>
           <span class="legend-item"><i class="swatch nn-route"></i>Πλησιέστερος γείτονας</span>
           <span class="legend-item"><i class="swatch opt-route"></i>Διόρθωση (2-opt)</span>
+          <span class="legend-item"><i class="swatch best-avg"></i>Καλύτερος μέσος</span>
+          <span class="legend-item"><i class="swatch best-worst"></i>Καλύτερη χειρότερη</span>
+          <span class="legend-item"><i class="swatch current-m"></i>Τρέχον Μ</span>
         </div>
         <small>ΕΓΣΑ87 · επίπεδες συντεταγμένες σε μέτρα</small>
       </figcaption>
@@ -281,7 +287,7 @@
   </main>
 
   <script src="https://cdn.jsdelivr.net/npm/ol@10.6.1/dist/ol.js"></script>
-  <script src="campus.js?v=5"></script>
-  <script src="campus-page.js?v=5"></script>
+  <script src="campus.js?v=6"></script>
+  <script src="campus-page.js?v=6"></script>
 </body>
 </html>
